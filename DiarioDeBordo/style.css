@@ -1,0 +1,214 @@
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+    background: #ffff00;
+    color: #000;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header__title {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.header__install-button {
+    background: #e9ecef;
+    color: #007bff;
+    border: 1px solid #cce3f6;
+    font-size: 0.95rem;
+    padding: 0.4rem 0.8rem;
+    box-shadow: none;
+    transition: background 0.2s, color 0.2s;
+    margin-top: 1rem;
+    display: none;
+}
+.header__install-button:hover {
+    background: #f5faff;
+    color: #0056b3;
+    border-color: #b3d7f2;
+}
+
+/* =========================
+   MAIN
+========================= */
+.main {
+    width: min(900px, 90%);
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.section {
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* =========================
+   FORM
+========================= */
+.main__form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.main__form-title,
+.main__list-title {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.main__form-input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.main__form-input:focus {
+    border-color: #ffff00;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.12);
+}
+
+.main__form-button {
+    background: #ffff00;
+    color: #000;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.main__form-button:hover {
+    background: #0056b3;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   TAREFAS
+========================= */
+.main__list-tarefas {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.tarefa {
+    min-height: 160px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #ffff00;
+    border-radius: 12px;
+    padding: 25px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 12px;
+
+    text-align: left;
+    font-size: 1rem;
+    color: #1e293b;
+
+    position: relative;
+    overflow-wrap: anywhere;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarefa h3 {
+    font-size: 1.2rem;
+    color: #1e293b;
+    padding-right: 25px;
+}
+
+.tarefa p {
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #64748b;
+}
+
+.tarefa:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   BOTÃO REMOVER
+========================= */
+.tarefa__remover {
+    align-self: flex-end;
+    position: static;
+
+    padding: 9px 18px;
+    border: none;
+    border-radius: 8px;
+
+    background: #ef4444;
+    color: #fff;
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.tarefa__remover:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+@media (max-width: 600px) {
+    .main {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    .header__title {
+        font-size: 1.6rem;
+    }
+
+    .main__list-tarefas {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Diário de Bordo</title>
+    <link rel="shortcut icon" href="./icons/favicon.ico" type="image/x-icon">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#ffff00">
+</head>
+<body>
+    <header class="header">
+        <h1 class="header__title">Lista de Tarefa</h1>
+         <button class ="header__install-button button">Instalar app</button>
+    </header>
+
+    <main class="main">
+        <section class="main__form section">
+            <h2 class="main__form-title">Novo Tarefa</h2>
+            <input type="text" class="main__form-input main__form-input--titulo" placeholder="Titulo">
+            <input type="text" class="main__form-input main__form-input--descricao" placeholder="Descrição">
+            <input type="date" class="main__form-input main__form-input--data">
+            <button class="main__form-button button">Adicionar</button>
+        </section>
+
+        <section class="main__list section">
+            <h2 class="main__list-title">Minhas Tarefa</h2>
+            <ul class="main__list-tarefas"></ul>
+        </section>
+    </main>
+    <script src="./script.js"></script>
+    
+    
+</body>
+</html>
